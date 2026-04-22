@@ -1,0 +1,42 @@
+[
+  {
+    "id": "009icjh3",
+    "title": "Complete math assignment",
+    "dueDate": null,
+    "tags": [],
+    "status": "completed",
+    "createdAt": "2026-04-22T04:50:46.287Z",
+    "completedAt": "2026-04-22T04:52:02.965Z"
+  },
+  {
+    "id": "79h7l5qk",
+    "title": "buy groceries",
+    "dueDate": null,
+    "tags": [
+      "errands"
+    ],
+    "status": "pending",
+    "createdAt": "2026-04-22T04:58:10.990Z"
+  },
+  {
+    "id": "c7p3xf8w",
+    "title": "reply to emails",
+    "dueDate": null,
+    "tags": [
+      "work"
+    ],
+    "status": "completed",
+    "createdAt": "2026-04-22T04:58:24.248Z",
+    "completedAt": "2026-04-22T04:59:34.741Z"
+  },
+  {
+    "id": "jn7sy3ld",
+    "title": "submit project report",
+    "dueDate": null,
+    "tags": [
+      "work"
+    ],
+    "status": "pending",
+    "createdAt": "2026-04-22T04:58:56.366Z"
+  }
+]
